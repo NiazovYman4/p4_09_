@@ -1,0 +1,25 @@
+#header{
+    padding-top: 35px;
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+ 
+    p{
+        color: aliceblue;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        gap: 120px;
+        
+       li{
+     a{
+          color: aliceblue;
+     }
+       }
+    }
+}
+}
